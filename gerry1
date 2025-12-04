@@ -1,0 +1,24 @@
+using System;
+
+namespace ExamSolution
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            CalculateArea();
+            Console.ReadKey();
+        }
+
+        static double RectangleArea(double length, double width)
+        {
+            return length * width;
+        }
+
+        static void CalculateArea()
+        {
+            double area = RectangleArea(7, 4);
+            Console.WriteLine("Area of Rectangle = " + area + " cm²");
+        }
+    }
+}
